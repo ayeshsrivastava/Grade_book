@@ -36,3 +36,8 @@ C: 70-79
 D: 60-69
 
 F: <60
+
+<img width="1920" height="1020" alt="gradebook py - PYTHON,WEB (Workspace) - Visual Studio Code 11-11-2025 21_40_41" src="https://github.com/user-attachments/assets/89a3759a-a685-4a63-9b8d-e05d58a65dc1" />
+<img width="1920" height="1020" alt="gradebook py - PYTHON,WEB (Workspace) - Visual Studio Code 11-11-2025 21_40_51" src="https://github.com/user-attachments/assets/2d62788e-232d-4d22-b0e8-6869dc5ef717" />
+
+
